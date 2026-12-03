@@ -1,0 +1,50 @@
+{
+    "settings": {
+        "push_to_talk_key": "f9",
+        "model": "tiny.en"
+    },
+    "commands": {
+        "copy": {
+            "keys": "ctrl+c"
+        },
+        "paste": {
+            "keys": "ctrl+v"
+        },
+        "comment": {
+            "sequence": [
+                {
+                    "press": "ctrl+k",
+                    "delay": 100
+                },
+                {
+                    "press": "ctrl+c"
+                }
+            ]
+        },
+        "undo comment": {
+            "sequence": [
+                {
+                    "press": "ctrl+k",
+                    "delay": 100
+                },
+                {
+                    "press": "ctrl+u"
+                }
+            ]
+        },
+        "sprint forward": {
+            "sequence": [
+                {
+                    "down": "shift"
+                },
+                {
+                    "press": "w",
+                    "delay": 1000
+                },
+                {
+                    "up": "shift"
+                }
+            ]
+        }
+    }
+}
